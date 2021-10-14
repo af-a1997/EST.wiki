@@ -9,10 +9,10 @@ Here is a summary of all the activities that needed to be done for the project, 
 - [X] Menu with functions added over time. 🛑
 - [X] Fully functional product search by ID using `for` loop.
 - [X] Fully functional product search by name using `for` loop.
-- [ ] Stock a product, the product to be stocked had to be given a random stock amount and a date, and it was for all +10k products loaded in the RAM. ⚠️
-- [ ] Take out `x` products as chosen by the user.
-- [ ] Fully functional product search by ID using binary search. ⚠️
-- [ ] Look up for products via binary tree, this would have been the fourth function in the system, but there wasn't time to implement it and it seems to take a significant chunk of RAM (the computer I had been able to use for developing was mostly poor on specs, having an Intel Atom processor with no cooling area and 4GB of RAM)
+- [X] Stock a product, the product to be stocked had to be given a random stock amount and a date, and it was for all +10k products loaded in the RAM. ⚠️
+- [X] Take out `x` products as chosen by the user. ⚠️
+- [X] Fully functional product search by ID using binary search.
+- [X] Look up for products via binary tree, this would have been the fourth function in the system, but there wasn't time to implement it and it seems to take a significant chunk of RAM (the computer I had been able to use for developing was mostly poor on specs, having an Intel Atom processor with no cooling area and 4GB of RAM). ⚠️
 
 ## Reference
 * 🛑 = Some features are missing or don't work properly.
