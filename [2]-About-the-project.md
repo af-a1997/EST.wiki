@@ -11,12 +11,9 @@ And yes, the database has to be loaded in the RAM, which can be tough on older c
 
 # Your plans for the future?
 
-After Oct. 15<sup>th</sup>, 2021 &mdash; I'll be finishing the semester, and that's when the repository will stop receiving updates, reasons include not being able to organize my own time for the past couple months (though I'll work on countering that problem), certain creativity handicaps (for example, when naming the repository and project), a compression in the course's program for the semester (since there was one instead of multiple classes per day and via meeting solutions) which just made things rushed and harder to understand, teachers left students to the mercy of "complementary information research" more frequently than Irl classes, reaching out the teachers was somewhat harder and since this repository is just part of a test and is kind of messy, I think it's best to start something new as a way to practice and have more time to work with GUIs.
-...Oh, and it's a hassle to set it up for what little it does, all the more reason to research on how to automate database creation and perhaps assisting the user with installing an SQL server to use locally.
+After Oct. 15<sup>th</sup>, 2021 &mdash; I'll be finishing the semester, and that's when the repository will stop receiving updates, there's a bunch of reasons for that, but most importantly I think it's best to focus on new ideas, some of which allow for limitless creativity.
 
 So, after finishing this system, I will think of my own idea of a system and use it to practice on my own, I do want to get better in Java and other programming languages in which I could excel at and provide assistance to programmers in the making.
-
-Of course, I'll continue taking part of this career, it's free and the teachers are mostly nice, plus I've grown fond of its environment Irl and I've already cleared 1.5 years out of the 3 the career takes for completion, it'd be a shame to give up since that'd make the time spent a waste, and even though I have gotten interested in other things, I'm still down to learn coding.
 
 # Is this repository going to be deleted?
 
