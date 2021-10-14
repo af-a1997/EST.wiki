@@ -5,7 +5,7 @@ First of, you'll need an IDE that works with Java, I recommend [IntelliJ Idea Co
 After installing/opening the IDE you want to use, clone the repository wherever you want and open the `ERP_System` folder into the IDE and make a project out of the folder itself, then download the comma-separated value database available [here](https://www.kaggle.com/datafiniti/electronic-products-prices).
 Once you download the database, copy/move it onto the `./ERP_System/_database` folder.
 
-Finally, edit the location of the database between quotation marks at `./ERP_System/src/main/java/br/edu/ifsul/erp_system/database/DB_Loader.java:27`, this pinpoints where the database is (it's currently pointing to a folder in my SSD), be sure to use double backslashes instead of the usual one.
+Finally, edit the location of the database between quotation marks at `./ERP_System/src/main/java/br/edu/ifsul/erp_system/database/DB_Loader.java:36`, this pinpoints where the database is (it's currently pointing to a folder in my SSD), be sure to use double backslashes instead of the usual one.
 
 That's it, after this, move onto the next section.
 
