@@ -1,1 +1,1 @@
-Refer to [https://github.com/af-a1997/EST/wiki/%5B1%5D-Getting-started](this page), for some reason GitHub likes to create this nonsense of a page and not letting us delete it.
+Refer to [this page](https://github.com/af-a1997/EST/wiki/%5B1%5D-Getting-started), for some reason GitHub likes to create this nonsense of a page and not letting us delete it.
